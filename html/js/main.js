@@ -8,6 +8,16 @@ document.addEventListener('DOMContentLoaded', () => {
   // Current year in footer
   document.getElementById('year').textContent = new Date().getFullYear();
 
+  // Riwaq live pulse counter: 65 pulses on 2026-12-24 (Asia/Riyadh), +3 per day
+  const pulseEl = document.getElementById('riwaqPulses');
+  if (pulseEl) {
+    const base = Date.UTC(2026, 11, 24);
+    const riyadhNow = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Riyadh' }));
+    const today = Date.UTC(riyadhNow.getFullYear(), riyadhNow.getMonth(), riyadhNow.getDate());
+    const days = Math.max(0, Math.floor((today - base) / 86400000));
+    pulseEl.textContent = 65 + days * 3;
+  }
+
   // ============================================
   // Navbar scroll effect
   // ============================================
@@ -46,7 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // ============================================
   // Animated counters
   // ============================================
-  const counters = document.querySelectorAll('.stat-number');
+  const counters = document.querySelectorAll('.stat-number[data-target]');
   
   const animateCounter = (el) => {
     const target = parseInt(el.getAttribute('data-target'));

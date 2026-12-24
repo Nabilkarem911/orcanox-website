@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Riwaq logo">
+  <rect width="240" height="240" rx="36" fill="#0B0F19"/>
+  <path d="M55 205 V115 a65 65 0 0 1 130 0 V205" fill="none" stroke="#00C896" stroke-width="11" stroke-linecap="round"/>
+  <path d="M78 205 V122 a42 42 0 0 1 84 0 V205" fill="none" stroke="#00C896" stroke-width="7" stroke-linecap="round" opacity="0.65"/>
+  <circle cx="120" cy="140" r="17" fill="none" stroke="#22D3EE" stroke-width="5"/>
+  <circle cx="120" cy="140" r="6" fill="#22D3EE"/>
+  <path d="M40 205 H200" stroke="#00C896" stroke-width="9" stroke-linecap="round"/>
+</svg>
