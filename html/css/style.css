@@ -787,3 +787,30 @@ section {
 .governance{background:var(--bg-primary)}
 .governance code{color:var(--accent-2);font-family:var(--font-mono)}
 @media (max-width:768px){.riwaq-stats{gap:20px}}
+
+/* Autonomy Log (Riwaq governance record) */
+.autonomy-log{margin-top:56px;background:linear-gradient(180deg,#0e1424,#0B0F19);border:1px solid var(--border-color);border-radius:20px;padding:36px;position:relative;overflow:hidden}
+.autonomy-log::before{content:'';position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,#00C896,#22D3EE)}
+.autonomy-head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:28px}
+.autonomy-title{font-size:clamp(24px,3.4vw,34px);line-height:1.2;margin:10px 0}
+.autonomy-desc{color:var(--text-secondary);max-width:720px;font-size:15px}
+.autonomy-updated{flex:none;font-family:var(--font-mono);font-size:12px;color:#22D3EE;border:1px solid rgba(34,211,238,.4);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.autonomy-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.autonomy-card{background:var(--bg-card);border:1px solid var(--border-color);border-left:3px solid var(--border-color);border-radius:14px;padding:22px}
+.autonomy-card.is-approved{border-left-color:#00C896}
+.autonomy-card.is-rejected{border-left-color:#F87171}
+.autonomy-card.is-pending{border-left-color:#FBBF24}
+.autonomy-meta>span:first-child{white-space:nowrap}
+.autonomy-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:var(--font-mono);font-size:12px;color:var(--text-muted);margin-bottom:12px}
+.autonomy-status{font-family:var(--font-sans);font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:4px 10px;border:1px solid}
+.status-approved{color:#00C896;border-color:rgba(0,200,150,.5);background:rgba(0,200,150,.1)}
+.status-rejected{color:#F87171;border-color:rgba(248,113,113,.5);background:rgba(248,113,113,.1)}
+.status-pending{color:#FBBF24;border-color:rgba(251,191,36,.5);background:rgba(251,191,36,.1)}
+.autonomy-card h4{font-size:17px;line-height:1.35;margin-bottom:16px}
+.autonomy-stages{display:grid;gap:12px}
+.autonomy-stages div{display:grid;grid-template-columns:128px 1fr;gap:12px}
+.autonomy-stages dt{font-family:var(--font-mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#22D3EE;padding-top:3px}
+.autonomy-stages dd{color:var(--text-secondary);font-size:14px;line-height:1.55}
+.autonomy-note{margin-top:22px;color:var(--text-muted);font-size:13px}
+@media (max-width:900px){.autonomy-grid{grid-template-columns:1fr}}
+@media (max-width:768px){.autonomy-meta{font-size:11px}.autonomy-card{padding:18px}.autonomy-log{padding:24px 18px;margin-top:40px}.autonomy-head{flex-direction:column}.autonomy-stages div{grid-template-columns:1fr;gap:2px}}
