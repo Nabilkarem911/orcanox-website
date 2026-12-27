@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Ads Waste Miner — Find wasted search-term spend free</title>
+<meta name="description" content="Upload your Google Ads search terms report and see how much you spent on clicks that never converted, with a ready negative keyword list. Free, private, runs in your browser.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b1220;color:#eef2f8}
+.wrap{max-width:920px;margin:0 auto;padding:48px 20px 70px}
+.kicker{color:#ffb340;font-weight:900;letter-spacing:2px;font-size:13px}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.08;margin:14px 0}
+.sub{color:#aebdd6;font-size:18px;line-height:1.55;max-width:720px}
+.card{background:#111c31;border:1px solid #26395e;border-radius:18px;padding:22px;margin-top:26px}
+label{font-weight:800;display:block;margin:14px 0 8px}
+input[type=file],textarea{width:100%;background:#0b1220;border:1px solid #26395e;border-radius:12px;color:#eef2f8;padding:12px}
+textarea{min-height:110px;font-family:ui-monospace,monospace;font-size:13px}
+button{background:#ffb340;border:0;border-radius:12px;padding:13px 20px;font-weight:900;cursor:pointer;color:#0b1220;font-size:15px}
+button.ghost{background:#1a2947;color:#eef2f8;border:1px solid #26395e}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:18px}
+.stat{background:#0b1220;border:1px solid #26395e;border-radius:14px;padding:16px}
+.stat b{font-size:26px;display:block}.stat span{color:#aebdd6;font-size:13px}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #26395e}th{color:#aebdd6}
+.tag{background:#3a1d1d;color:#ff9c9c;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:800}
+.tag.intent{background:#3a2c10;color:#ffb340}
+.note{color:#aebdd6;font-size:14px;line-height:1.6}
+a{color:#ffb340}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}
+.step{background:#111c31;border:1px solid #26395e;border-radius:14px;padding:16px}.step b{color:#ffb340}
+</style></head><body><div class="wrap">
+<div class="kicker">ORCANOX · FREE TOOL</div>
+<h1>How much did Google Ads waste on clicks that never bought?</h1>
+<p class="sub">Upload your search terms report. Waste Miner finds the terms that spent money with zero conversions, flags wrong-intent searches (free, jobs, used, DIY…), and gives you a ready negative keyword list. Everything runs in your browser — your data never leaves your device.</p>
+<div class="steps">
+<div class="step"><b>1.</b> In Google Ads open <b>Keywords → Search terms</b> and download the report as CSV.</div>
+<div class="step"><b>2.</b> Upload or paste it below. No account, no sign-up.</div>
+<div class="step"><b>3.</b> Download the negative list and add it to your account.</div>
+</div>
+<div class="card">
+<label>Upload search terms CSV</label>
+<input type="file" id="file" accept=".csv,text/csv">
+<label>…or paste rows here</label>
+<textarea id="paste" placeholder="Search term,Clicks,Cost,Conversions&#10;running shoes,120,84.20,6&#10;free running shoes,40,31.50,0"></textarea>
+<div class="row">
+<button id="analyze">Find my wasted spend</button>
+<button class="ghost" id="sample">Try sample data</button>
+<button class="ghost" id="download" disabled>Download negative keyword list</button>
+</div>
+<div id="out"></div>
+</div>
+<div class="card">
+<h2>Want this checked every week automatically?</h2>
+<p class="note">We're building the paid version: weekly waste alerts, one-click negative lists, and budget pacing checks for advertisers and agencies — planned at $29/month, far under the $209/month tools. Join the waitlist and tell us your monthly ad spend so we build the right thing.</p>
+<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSdVXvXGophozFDX0AXMlmlQult1JBnRGLqrbTCwS1I8kyGbVA/viewform" target="_blank" rel="noopener">Join the waitlist →</a></p>
+<p class="note">Estimates from the report you provide. Review negatives before applying them; a zero-conversion term can still assist later sales. Not affiliated with Google.</p>
+</div>
+</div>
+<script>
+const INTENT=[/\bfree\b/i,/\bjob/i,/\bhiring\b/i,/\bsalary\b/i,/\bused\b/i,/\bcheap\b/i,/\bdiy\b/i,/\bhow to\b/i,/\bnear me\b/i,/\blogin\b/i,/\bdownload\b/i,/\bpdf\b/i,/\bcoupon\b/i,/\bdiscount code\b/i,/\bwholesale\b/i,/\bfranchise\b/i];
+let negatives=[];
+function parseCSV(text){
+  const rows=[];let row=[],cur='',q=false;
+  for(let i=0;i<text.length;i++){const c=text[i];
+    if(q){if(c=='"'){if(text[i+1]=='"'){cur+='"';i++}else q=false}else cur+=c}
+    else if(c=='"')q=true;
+    else if(c==','){row.push(cur);cur=''}
+    else if(c=='\n'){row.push(cur);rows.push(row);row=[];cur=''}
+    else if(c!='\r')cur+=c;}
+  if(cur||row.length){row.push(cur);rows.push(row)}
+  return rows.filter(r=>r.some(c=>String(c).trim()!==''));
+}
+function num(v){return parseFloat(String(v||'').replace(/[^0-9.\-]/g,''))||0}
+function analyze(text){
+  const rows=parseCSV(text);if(rows.length<2)return null;
+  const head=rows[0].map(h=>h.toLowerCase().trim());
+  const find=(names)=>head.findIndex(h=>names.some(n=>h.includes(n)));
+  let ti=find(['search term','keyword','query','term']);
+  let ci=find(['cost','spend','amount spent']);
+  let vi=find(['conversion','conv.','conversions']);
+  let ki=find(['click']);
+  if(ti<0)ti=0; if(ci<0)ci=2; if(vi<0)vi=3; if(ki<0)ki=1;
+  const items=[];
+  for(const r of rows.slice(1)){
+    const term=String(r[ti]||'').trim();if(!term||/^total/i.test(term))continue;
+    items.push({term,clicks:num(r[ki]),cost:num(r[ci]),conv:num(r[vi])});
+  }
+  const total=items.reduce((s,i)=>s+i.cost,0);
+  const waste=items.filter(i=>i.cost>0&&i.conv===0).sort((a,b)=>b.cost-a.cost);
+  const wasteSum=waste.reduce((s,i)=>s+i.cost,0);
+  return{items,total,waste,wasteSum};
+}
+function money(n){return '$'+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})}
+function render(res){
+  const out=document.getElementById('out');
+  if(!res||!res.items.length){out.innerHTML='<p class="note">Could not read that. Make sure the CSV has a header row with Search term, Clicks, Cost and Conversions.</p>';return}
+  negatives=res.waste.map(i=>i.term);
+  document.getElementById('download').disabled=!negatives.length;
+  const pct=res.total?Math.round(res.wasteSum/res.total*100):0;
+  let h='<div class="stats">'
+    +'<div class="stat"><b>'+money(res.wasteSum)+'</b><span>wasted on zero-conversion terms</span></div>'
+    +'<div class="stat"><b>'+pct+'%</b><span>of the spend in this report</span></div>'
+    +'<div class="stat"><b>'+res.waste.length+'</b><span>terms to review as negatives</span></div>'
+    +'<div class="stat"><b>'+money(res.total)+'</b><span>total spend analyzed</span></div></div>';
+  if(res.waste.length){
+    h+='<table><tr><th>Search term</th><th>Clicks</th><th>Cost</th><th>Flag</th></tr>';
+    for(const i of res.waste.slice(0,50)){
+      const intent=INTENT.some(r=>r.test(i.term));
+      h+='<tr><td>'+i.term.replace(/</g,'&lt;')+'</td><td>'+i.clicks+'</td><td>'+money(i.cost)+'</td><td>'+(intent?'<span class="tag intent">wrong intent</span>':'<span class="tag">no conversions</span>')+'</td></tr>';
+    }
+    h+='</table>';
+  }else h+='<p class="note">No zero-conversion spend found in this report. Either your negatives are already tight, or the date range is too short.</p>';
+  out.innerHTML=h;
+}
+document.getElementById('analyze').onclick=async()=>{
+  const f=document.getElementById('file').files[0];
+  const text=f?await f.text():document.getElementById('paste').value;
+  render(analyze(text));
+};
+document.getElementById('sample').onclick=()=>{
+  document.getElementById('paste').value=[
+'Search term,Clicks,Cost,Conversions',
+'running shoes men,210,168.40,14',
+'free running shoes,64,41.20,0',
+'running shoe store jobs,18,9.60,0',
+'best marathon shoes,96,88.10,7',
+'used running shoes cheap,52,33.75,0',
+'how to clean running shoes,30,12.40,0',
+'buy nike pegasus,140,126.00,11',
+'running shoes coupon code,22,15.90,0'].join('\n');
+  render(analyze(document.getElementById('paste').value));
+};
+document.getElementById('download').onclick=()=>{
+  const csv='Negative keyword,Match type\n'+negatives.map(t=>'"'+t.replace(/"/g,'""')+'",Exact').join('\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='negative-keywords.csv';a.click();
+};
+</script></body></html>
