@@ -29,7 +29,7 @@ a{color:#ffb340}
 </style></head><body><div class="wrap">
 <div class="kicker">ORCANOX · FREE TOOL</div>
 <h1>How much did Google Ads waste on clicks that never bought?</h1>
-<p class="sub">Upload your search terms report. Waste Miner finds the terms that spent money with zero conversions, flags wrong-intent searches (free, jobs, used, DIY…), and gives you a ready negative keyword list. Everything runs in your browser — your data never leaves your device.</p>
+<p class="sub">Upload your search terms report. Waste Miner finds the terms that spent money with zero conversions, flags wrong-intent searches (free, jobs, used, DIY…), and gives you a ready negative keyword list. Everything runs in your browser — your report never leaves your device. We only count how many analyses run (an anonymous counter ping with no file data, no search terms and no spend figures).</p>
 <div class="steps">
 <div class="step"><b>1.</b> In Google Ads open <b>Keywords → Search terms</b> and download the report as CSV.</div>
 <div class="step"><b>2.</b> Upload or paste it below. No account, no sign-up.</div>
@@ -50,7 +50,7 @@ a{color:#ffb340}
 <div class="card">
 <h2>Want this checked every week automatically?</h2>
 <p class="note">We're building the paid version: weekly waste alerts, one-click negative lists, and budget pacing checks for advertisers and agencies — planned at $29/month, far under the $209/month tools. Join the waitlist and tell us your monthly ad spend so we build the right thing.</p>
-<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSdVXvXGophozFDX0AXMlmlQult1JBnRGLqrbTCwS1I8kyGbVA/viewform" target="_blank" rel="noopener">Join the waitlist →</a></p>
+<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfGnzVTidwXms_Utq99RRsQvpwd-dGBmITrPL4T59ySGj8TsQ/viewform" target="_blank" rel="noopener">Join the waitlist →</a></p>
 <p class="note">Estimates from the report you provide. Review negatives before applying them; a zero-conversion term can still assist later sales. Not affiliated with Google.</p>
 </div>
 </div>
@@ -91,7 +91,7 @@ function analyze(text){
 function money(n){return '$'+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})}
 function render(res){
   const out=document.getElementById('out');
-  if(!res||!res.items.length){out.innerHTML='<p class="note">Could not read that. Make sure the CSV has a header row with Search term, Clicks, Cost and Conversions.</p>';return}
+  if(!res||!res.items.length){out.innerHTML='<p class="note">Could not read that. Make sure the CSV has a header row with Search term, Clicks, Cost and Conversions.</p>';return false}
   negatives=res.waste.map(i=>i.term);
   document.getElementById('download').disabled=!negatives.length;
   const pct=res.total?Math.round(res.wasteSum/res.total*100):0;
@@ -109,11 +109,16 @@ function render(res){
     h+='</table>';
   }else h+='<p class="note">No zero-conversion spend found in this report. Either your negatives are already tight, or the date range is too short.</p>';
   out.innerHTML=h;
+  return true;
+}
+function countAnalysis(){
+  // Anonymous usage counter: counts analyses only. No report data is sent.
+  try{fetch('https://abacus.jasoncameron.dev/hit/orcanox-waste-miner/analyses',{mode:'no-cors',keepalive:true}).catch(()=>{})}catch(e){}
 }
 document.getElementById('analyze').onclick=async()=>{
   const f=document.getElementById('file').files[0];
   const text=f?await f.text():document.getElementById('paste').value;
-  render(analyze(text));
+  if(render(analyze(text)))countAnalysis();
 };
 document.getElementById('sample').onclick=()=>{
   document.getElementById('paste').value=[
