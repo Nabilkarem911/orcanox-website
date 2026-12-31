@@ -45,7 +45,7 @@ a{color:#ffb340}
 </style></head><body><div class="wrap">
 <div class="kicker">ORCANOX · FREE TOOL</div>
 <h1>Free Amazon Profit Calculator</h1>
-<p class="sub">Most FBA math stops at sale price − referral − FBA fee − cost. That is how a deal that looks like +$20 quietly becomes a loss once prep, inbound, storage, returns, tariff and PPC are counted. This calculator counts every line and gives one verdict: <b>BUY, THIN, or NO-BUY</b>. No sign-up, runs in your browser.</p>
+<p class="sub">Most FBA math stops at sale price − referral − FBA fee − cost. That is how a deal that looks like +$20 quietly becomes a loss once prep, inbound, storage, returns, tariff and PPC are counted. This calculator counts every line and gives one verdict: <b>BUY, THIN, or NO-BUY</b>. No sign-up, runs in your browser. We only count anonymous aggregate page views, completed calculations and install clicks — no cookies, no personal data, none of your numbers.</p>
 
 <div class="card">
 <div class="grid">
@@ -76,7 +76,9 @@ a{color:#ffb340}
 </div>
 </details>
 
-<div class="verdict thin" id="verdictBox"><b id="verdict">—</b><p id="verdictText"></p></div>
+<div class="verdict thin" id="verdictBox"><b id="verdict">—</b><p id="verdictText"></p>
+<a class="cta install-cta" href="https://chromewebstore.google.com/detail/fba-true-profit-checker/jkanfompmgclcpdfkcaopmegjmpohfff" target="_blank" rel="noopener">Get this verdict on any product page — Add to Chrome free</a></div>
+<p class="note"><button type="button" id="exampleBtn" style="background:#1a2947;color:#eef2f8;border:1px solid #26395e;border-radius:10px;padding:9px 14px;font-weight:800;cursor:pointer">Try the worked example ($78 sale / $35 cost)</button></p>
 <div class="stats">
 <div class="stat"><b id="net">—</b><span>net profit / unit</span></div>
 <div class="stat"><b id="margin">—</b><span>margin</span></div>
@@ -92,7 +94,7 @@ a{color:#ffb340}
 <div class="card">
 <h2>Check deals on the product page itself</h2>
 <p class="note">True Profit Checker is our free Chrome extension: open any Amazon, Walmart or eBay product, type what you pay your supplier, and get the same verdict in the side panel — price read from the page, saved deals, and bulk supplier CSV checking. No account, no tracking, your numbers stay in your browser.</p>
-<a class="cta" href="https://chromewebstore.google.com/detail/fba-true-profit-checker/jkanfompmgclcpdfkcaopmegjmpohfff" target="_blank" rel="noopener">Add to Chrome — free</a>
+<a class="cta install-cta" href="https://chromewebstore.google.com/detail/fba-true-profit-checker/jkanfompmgclcpdfkcaopmegjmpohfff" target="_blank" rel="noopener">Add to Chrome — free</a>
 </div>
 
 <div class="card faq">
@@ -154,7 +156,15 @@ function render(){
   $("lines").innerHTML=has?rows.filter(([,v])=>v!==0).map(([k,v])=>"<tr><td>"+k+"</td><td>"+money(v)+"</td></tr>").join(""):"";
   $("hiddenNote").textContent=has?"Naive math would say "+money(r.naive)+" profit. Hidden costs the basic math forgets: "+money(r.hidden)+" per unit.":"Type your supplier price to see the full breakdown.";
 }
-for(const f of FIELDS)$(f).addEventListener("input",render);
+/* Anonymous aggregate counters only (same mechanism as Ads Waste Miner):
+   no cookies, no fingerprinting, no entered numbers are sent. */
+function ping(key){try{fetch("https://abacus.jasoncameron.dev/hit/orcanox-true-profit/"+key,{mode:"no-cors",keepalive:true}).catch(()=>{})}catch(e){}}
+ping("page-view");
+let calcCounted=false;
+function maybeCountCalc(){const r=computeProfit(Object.fromEntries(FIELDS.map(f=>[f,$(f).value])));if(!calcCounted&&r.price>0&&r.cost>0){calcCounted=true;ping("calc-complete")}}
+for(const f of FIELDS)$(f).addEventListener("input",()=>{render();maybeCountCalc()});
+document.querySelectorAll(".install-cta").forEach(a=>a.addEventListener("click",()=>ping("install-click")));
+$("exampleBtn").addEventListener("click",()=>{const ex={salePrice:78,cost:35,referralPct:15,fbaFee:"5.50",prep:"0.85",inbound:"0.65",storage:"0.35",removal:0,returnRate:6,tariffPct:0,ppc:0,vatPct:0,units:100};for(const f of FIELDS)$(f).value=ex[f];render();maybeCountCalc()});
 $("category").addEventListener("change",e=>{$("referralPct").value=e.target.value;render()});
 $("size").addEventListener("change",e=>{$("fbaFee").value=e.target.value;render()});
 render();
