@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Amazon Profit Calculator — FBA Fees, Margin & ROI | True Profit Checker</title>
+<meta name="description" content="Free Amazon FBA profit calculator: referral fee, FBA fee, prep, inbound, storage, returns, tariff, PPC and VAT counted line by line. Instant BUY / THIN / NO-BUY verdict, break-even price and max buy cost. No sign-up.">
+<link rel="canonical" href="https://orcanox.xyz/amazon-profit-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Amazon Profit Calculator — every FBA cost counted">
+<meta property="og:description" content="The deal that looks profitable often isn't. Count referral, FBA, prep, inbound, storage, returns, tariff, PPC and VAT before you buy. Free, no sign-up.">
+<meta property="og:url" content="https://orcanox.xyz/amazon-profit-calculator.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How do I calculate Amazon FBA profit?","acceptedAnswer":{"@type":"Answer","text":"Start with the sale price, subtract the referral fee, FBA fulfilment fee, your landed cost (buy cost plus tariff, prep, inbound shipping and storage), expected returns loss, removal, PPC per unit and any VAT portion. What remains is net profit per unit; divide by sale price for margin and by landed cost for ROI."}},
+{"@type":"Question","name":"What margin should an Amazon FBA product have?","acceptedAnswer":{"@type":"Answer","text":"Many sellers target at least 15% net margin and 35% ROI after all costs, so one fee change or a returns spike does not erase the profit. This calculator flags deals below that as THIN."}},
+{"@type":"Question","name":"Are the fees in this calculator Amazon's live fees?","acceptedAnswer":{"@type":"Answer","text":"No. Referral percentages and FBA fees here are estimates you can edit. Always verify current fees for your category and size tier in Seller Central before buying inventory."}},
+{"@type":"Question","name":"What is break-even price and max buy cost?","acceptedAnswer":{"@type":"Answer","text":"Break-even price is the lowest sale price at which net profit is zero. Max buy cost is the highest supplier price that still leaves a 20% margin at your sale price — useful when negotiating."}}
+]}
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b1220;color:#eef2f8}
+.wrap{max-width:920px;margin:0 auto;padding:48px 20px 70px}
+.kicker{color:#ffb340;font-weight:900;letter-spacing:2px;font-size:13px}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.08;margin:14px 0}
+.sub{color:#aebdd6;font-size:18px;line-height:1.55;max-width:740px}
+.card{background:#111c31;border:1px solid #26395e;border-radius:18px;padding:22px;margin-top:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+label{font-weight:800;display:block;font-size:14px}
+label span{display:block;color:#aebdd6;font-weight:400;font-size:12px;margin-top:2px}
+input,select{width:100%;background:#0b1220;border:1px solid #26395e;border-radius:12px;color:#eef2f8;padding:12px;margin-top:8px;font-size:16px}
+details{margin-top:18px}summary{cursor:pointer;font-weight:800;color:#ffb340}
+.verdict{border-radius:16px;padding:20px;margin-top:20px;text-align:center;border:1px solid #26395e;background:#0b1220}
+.verdict b{font-size:40px;letter-spacing:1px}
+.verdict p{color:#aebdd6;margin:6px 0 0}
+.good b{color:#4ade80}.bad b{color:#ff9c9c}.thin b{color:#ffb340}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}
+.stat{background:#0b1220;border:1px solid #26395e;border-radius:14px;padding:16px}
+.stat b{font-size:24px;display:block}.stat span{color:#aebdd6;font-size:13px}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+td{padding:9px 8px;border-bottom:1px solid #26395e}td:last-child{text-align:right;font-weight:700}
+.cta{display:inline-block;background:#ffb340;color:#0b1220;border-radius:12px;padding:14px 22px;font-weight:900;text-decoration:none;font-size:16px;margin-top:14px}
+.note{color:#aebdd6;font-size:14px;line-height:1.65}
+h2{margin-top:0}
+.faq p{color:#aebdd6;line-height:1.65}
+a{color:#ffb340}
+</style></head><body><div class="wrap">
+<div class="kicker">ORCANOX · FREE TOOL</div>
+<h1>Free Amazon Profit Calculator</h1>
+<p class="sub">Most FBA math stops at sale price − referral − FBA fee − cost. That is how a deal that looks like +$20 quietly becomes a loss once prep, inbound, storage, returns, tariff and PPC are counted. This calculator counts every line and gives one verdict: <b>BUY, THIN, or NO-BUY</b>. No sign-up, runs in your browser.</p>
+
+<div class="card">
+<div class="grid">
+<label>Sale price ($)<input id="salePrice" type="number" inputmode="decimal" min="0" step="0.01" value="78"></label>
+<label>What you pay your supplier ($)<span>per unit — the one number that matters</span><input id="cost" type="number" inputmode="decimal" min="0" step="0.01" value="35"></label>
+<label>Category (referral %)<select id="category">
+<option value="15" selected>Most products (15%)</option><option value="8">Electronics (8%)</option>
+<option value="17">Clothing (17%)</option><option value="15">Books &amp; media (15%)</option>
+<option value="15">Grocery &amp; health (15%)</option><option value="20">Jewelry (20%)</option></select></label>
+<label>Size (FBA fee estimate)<select id="size">
+<option value="3.50">Small &amp; light ($3.50)</option><option value="5.50" selected>Standard ($5.50)</option>
+<option value="7.50">Large ($7.50)</option><option value="12.00">Oversize ($12.00)</option></select></label>
+<label>Units<input id="units" type="number" inputmode="numeric" min="1" step="1" value="100"></label>
+</div>
+<details>
+<summary>Advanced costs — prep, inbound, storage, returns, tariff, PPC, VAT</summary>
+<div class="grid" style="margin-top:16px">
+<label>Referral %<input id="referralPct" type="number" inputmode="decimal" min="0" step="0.1" value="15"></label>
+<label>FBA fee ($)<input id="fbaFee" type="number" inputmode="decimal" min="0" step="0.01" value="5.50"></label>
+<label>Prep / unit ($)<input id="prep" type="number" inputmode="decimal" min="0" step="0.01" value="0.85"></label>
+<label>Shipping to Amazon / unit ($)<input id="inbound" type="number" inputmode="decimal" min="0" step="0.01" value="0.65"></label>
+<label>Storage / unit ($)<input id="storage" type="number" inputmode="decimal" min="0" step="0.01" value="0.35"></label>
+<label>Removal cost / unit sold, expected ($)<input id="removal" type="number" inputmode="decimal" min="0" step="0.01" value="0"></label>
+<label>Returns %<input id="returnRate" type="number" inputmode="decimal" min="0" step="0.1" value="6"></label>
+<label>Tariff %<input id="tariffPct" type="number" inputmode="decimal" min="0" step="0.1" value="0"></label>
+<label>PPC / advertising per unit ($)<input id="ppc" type="number" inputmode="decimal" min="0" step="0.01" value="0"></label>
+<label>VAT % (if price includes VAT)<input id="vatPct" type="number" inputmode="decimal" min="0" step="0.1" value="0"></label>
+</div>
+</details>
+
+<div class="verdict thin" id="verdictBox"><b id="verdict">—</b><p id="verdictText"></p></div>
+<div class="stats">
+<div class="stat"><b id="net">—</b><span>net profit / unit</span></div>
+<div class="stat"><b id="margin">—</b><span>margin</span></div>
+<div class="stat"><b id="roi">—</b><span>ROI on landed cost</span></div>
+<div class="stat"><b id="total">—</b><span>total profit for units</span></div>
+<div class="stat"><b id="breakEven">—</b><span>break-even sale price</span></div>
+<div class="stat"><b id="maxCost">—</b><span>max buy cost @ 20% margin</span></div>
+</div>
+<table id="lines"></table>
+<p class="note" id="hiddenNote"></p>
+</div>
+
+<div class="card">
+<h2>Check deals on the product page itself</h2>
+<p class="note">True Profit Checker is our free Chrome extension: open any Amazon, Walmart or eBay product, type what you pay your supplier, and get the same verdict in the side panel — price read from the page, saved deals, and bulk supplier CSV checking. No account, no tracking, your numbers stay in your browser.</p>
+<a class="cta" href="https://chromewebstore.google.com/detail/fba-true-profit-checker/jkanfompmgclcpdfkcaopmegjmpohfff" target="_blank" rel="noopener">Add to Chrome — free</a>
+</div>
+
+<div class="card faq">
+<h2>How Amazon FBA profit really works</h2>
+<p><b>How do I calculate Amazon FBA profit?</b> Start with the sale price, subtract the referral fee, FBA fulfilment fee, your landed cost (buy cost plus tariff, prep, inbound shipping and storage), expected returns loss, removal, PPC per unit and any VAT portion. What remains is net profit per unit; divide by sale price for margin and by landed cost for ROI.</p>
+<p><b>What margin should an FBA product have?</b> Many sellers target at least 15% net margin and 35% ROI after all costs, so one fee change or a returns spike does not erase the profit. Deals below that are flagged THIN here.</p>
+<p><b>What are break-even price and max buy cost?</b> Break-even is the lowest sale price where net profit is zero. Max buy cost is the highest supplier price that still leaves a 20% margin — the number to take into negotiation.</p>
+<p><b>Are these Amazon's live fees?</b> No. Referral percentages and FBA fees here are editable estimates, not live confirmed fees. Always verify current fees for your category and size tier in Seller Central before buying inventory. Estimates depend on the numbers you enter. True Profit Checker is an independent tool and is not affiliated with Amazon.</p>
+</div>
+</div>
+<script>
+"use strict";
+/* Same math as the True Profit Checker extension (calc.js). Every fee is
+   entered or editable by the seller; nothing pretends to be a live fee table. */
+function num(v){const n=parseFloat(v);return Number.isFinite(n)&&n>0?n:0}
+function computeProfit(inputs){
+  const price=num(inputs.salePrice),cost=num(inputs.cost);
+  const referralPct=Math.min(100,num(inputs.referralPct))/100;
+  const fba=num(inputs.fbaFee),prep=num(inputs.prep),inbound=num(inputs.inbound);
+  const storage=num(inputs.storage),removal=num(inputs.removal);
+  const returnRate=Math.min(100,num(inputs.returnRate))/100;
+  const tariffPct=num(inputs.tariffPct)/100,ppc=num(inputs.ppc);
+  const vatPct=Math.min(100,num(inputs.vatPct))/100;
+  const vat=price-price/(1+vatPct);
+  const units=Math.max(1,Math.round(num(inputs.units))||1);
+  const referral=price*referralPct,tariff=cost*tariffPct;
+  const returns=returnRate*(referral+fba);
+  const landed=cost+tariff+prep+inbound+storage;
+  const net=price-vat-referral-fba-returns-removal-ppc-landed;
+  const naive=price-referral-fba-cost,hidden=naive-net;
+  const margin=price>0?(net/price)*100:0,roi=landed>0?(net/landed)*100:0;
+  const denom=1/(1+vatPct)-referralPct-returnRate*referralPct;
+  const breakEven=denom>0?(landed+fba+returnRate*fba+removal+ppc)/denom:0;
+  const maxCost=(price/(1+vatPct)-price*0.2-referral-fba-returns-removal-ppc-prep-inbound-storage)/(1+tariffPct);
+  const verdict=price<=0?{label:"—",tone:"thin",text:"Enter a sale price to see the verdict."}
+    :net<=0?{label:"NO-BUY",tone:"bad",text:"Loses money once every cost line is counted."}
+    :margin>=15&&roi>=35?{label:"BUY",tone:"good",text:"Clears 15% margin and 35% ROI after all counted costs."}
+    :{label:"THIN",tone:"thin",text:"Positive, but under 15% margin or 35% ROI. One fee change can erase it."};
+  return{price,cost,referral,fba,prep,inbound,storage,removal,tariff,returns,ppc,vat,landed,net,naive,hidden,margin,roi,breakEven,maxCost,units,totalNet:net*units,verdict};
+}
+const $=id=>document.getElementById(id);
+const money=n=>"$"+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+const FIELDS=["salePrice","cost","referralPct","fbaFee","prep","inbound","storage","removal","returnRate","tariffPct","ppc","vatPct","units"];
+function render(){
+  const inputs={};for(const f of FIELDS)inputs[f]=$(f).value;
+  const r=computeProfit(inputs);
+  const box=$("verdictBox");box.className="verdict "+r.verdict.tone;
+  $("verdict").textContent=r.verdict.label;$("verdictText").textContent=r.verdict.text;
+  const has=r.price>0&&r.cost>0;
+  $("net").textContent=has?money(r.net):"—";
+  $("margin").textContent=has?r.margin.toFixed(1)+"%":"—";
+  $("roi").textContent=has?r.roi.toFixed(0)+"%":"—";
+  $("total").textContent=has?money(r.totalNet):"—";
+  $("breakEven").textContent=r.price>0?money(r.breakEven):"—";
+  $("maxCost").textContent=r.price>0?money(Math.max(0,r.maxCost)):"—";
+  const rows=[["Sale price",r.price],["VAT portion removed",-r.vat],["Referral fee",-r.referral],["FBA fee (estimate)",-r.fba],
+    ["Returns reserve (expected)",-r.returns],["Removal (expected)",-r.removal],["PPC / advertising",-r.ppc],
+    ["Landed cost (buy + tariff + prep + inbound + storage)",-r.landed],["Net profit / unit",r.net]];
+  $("lines").innerHTML=has?rows.filter(([,v])=>v!==0).map(([k,v])=>"<tr><td>"+k+"</td><td>"+money(v)+"</td></tr>").join(""):"";
+  $("hiddenNote").textContent=has?"Naive math would say "+money(r.naive)+" profit. Hidden costs the basic math forgets: "+money(r.hidden)+" per unit.":"Type your supplier price to see the full breakdown.";
+}
+for(const f of FIELDS)$(f).addEventListener("input",render);
+$("category").addEventListener("change",e=>{$("referralPct").value=e.target.value;render()});
+$("size").addEventListener("change",e=>{$("fbaFee").value=e.target.value;render()});
+render();
+</script></body></html>
