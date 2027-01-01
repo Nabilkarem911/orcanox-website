@@ -1,310 +1,307 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Orcanox — Riwaq Agent, a governed continuously living AI agent">
-  
-  <!-- Google Site Verification - Replace with actual key -->
-  <meta name="google-site-verification" content="YOUR_GOOGLE_VERIFICATION_KEY" />
-  
-  <title>Orcanox — Riwaq Agent</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-</head>
-<body>
-  <!-- Navigation -->
-  <nav class="navbar" id="navbar">
-    <div class="container nav-container">
-      <a href="/" class="logo">
-        <svg viewBox="0 0 559 446" class="logo-icon" aria-hidden="true">
-          <path fill="currentColor" d="M390 56v12c.1 2.3.5 4 1 6a73 73 0 0 0 12 24c2 2.3 5.7 4 7 7 4 3.4 9.6 6.8 14 9 1.7.6 5.7 1.1 7 2 1.9 1.3 2.9 2.3 0 4v1c-.6 1.8-1.9 3.5-3 5q-3 4-7 7c-4.3 3.2-9.5 6.8-15 7h-1q-2 1.6-5 2h-4c-5.2.7-12.9 2.2-18 0h-6c-1.6 0-3-.8-4-1h-3a17 17 0 0 1-6-2h-1c-2.5-.1-4-1.2-6-2l-4-1c-8.4-2-20.3-6.6-27-12h-1c-4.6-1-9.5-4.3-13.7-6.3s-10.5-3-13.3-6.7h-1c-4-1-8.9-3.5-12-6h-1c-6.8-1.6-13.6-6-20-9-6.5-2.8-14.6-5.7-20-10h-1c-7-1.2-15.4-4-22-6h-97c-5.3 4.3-13.7 4.3-18.7 10.3S90.8 101 88 108c-.4 1.5-.8 2.3-1 4-.2 1.6-.8 4-1 5v51c.2 1.2.8 3.2 1 5 .2 2 .5 3.2 1 5a79 79 0 0 0 6 12c.8.7 1.4 2.2 2 3 1.8 2 4.9 3.4 6 6 9.5 8.3 23.5 10.3 33 18h1c5.1 1.2 12 4.8 16 8h1c4 1 8.9 3.5 12 6h1q4.6 1.2 8 4h1c2 .1 2.6 1.3 4 2 1.6.8 2.7.7 4 2h1q2.5.3 4 2h1c3 .7 6.7 2 9 4h1c4.7.8 13.4 3.1 17 6h1c2.5.1 4 1.3 6 2 1.8.4 3 .8 5 1q3 .4 5 1c1.6-.2 2 0 3 1h1q2.5-.5 4 1h1q2.5-.5 4 1h1c2.2-.2 4.5-.3 6 1h1q4-.4 7 1h45c1.2-.2 3.1-1 5-1h6c1.5-.6 2.9-1.3 5-1h1q1.5-1.4 4-1h1q1.5-1.4 4-1h1c2.4-1.3 5-1.6 8-2l5-1c2-.7 3.6-1.6 6-2 4-.7 7.2-1.7 11-3 2.3-1 4.2-2.5 7-3h1q1.5-1.7 4-2h1c1.9-1.5 3.9-2 6-3q2.9-1.6 6-3a95 95 0 0 0 11-5c4.4-2.8 8.9-6 14-8 0 0 .6.2 1 0 1.8-2.8 7-4.8 10-6 0 0 .6.2 1 0 1.5-2.4 5.3-4 8-5 0 0 .6.2 1 0 1.5-2.4 5.3-4 8-5 0 0 .6.2 1 0 1.3-2 3.8-3.1 6-4 0 0 .6.2 1 0 2-3 7.7-5.6 11-7l5-2c6.3-3.8 11.8-9.6 18-14v-1c0-1.9-.4-4.2 0-6-1-4.5-3.9-5.5-7-8h-1c-1.2 0-2.8-.2-4 0-8.9 1.7-16.5 11.3-25.2 14.8-8.8 3.4-16.9 10.7-25.8 14.2h-1c-10.9 10.6-29.2 16-42.7 23.3S343.7 234.6 328 235h-1q-1.5 1.4-4 1h-1q-1.5 1.4-4 1h-1c-1.5 1.3-3.9 1.2-6 1h-1c-1.7 1.3-4.6 1.2-7 1-1 .2-2.4 1-4 1h-5c-6.6 0-13.4.4-20 0-1.9-.1-2.7.3-4-1h-8c-2.8-.2-5.7-1.3-8-2h-2q-5.7.4-10-2h-1q-4.5 0-8-2h-1a10 10 0 0 1-6-2h-1c-5.9-.2-12-3.8-17-6l-4-1c-1.7-.5-2.8-.7-4-2h-1q-2.5-.2-4-2h-1q-3.4-.9-6-3h-1c-3.5-.8-7.3-2.9-10-5h-1c-1.7 0-2.2-.7-3-2h-1c-11.6-2.7-23.2-11.5-34.2-15.8-11-4.2-25.9-9.2-29.8-21.2h4c16.2 0 32.8-1 49 0 1.7.1 3 .8 4 1 2.1.4 3.4-.5 5 1h1c3.6.1 8.4 1.8 11 4h1a45 45 0 0 1 18 8h1q4.6 1.2 8 4h1c4.2 1 8.3 3.4 12 5q3.4 1.2 7 2c5.7 1.3 13 2.3 18 5h1c3.7-.2 7 1.1 10 2h9c1.6 0 3 .8 4 1h32c2.2-1.6 6-1 9-1h1a63 63 0 0 1 22-4 22 22 0 0 1 8-2c1.7-1.4 3.7-1.6 6-2a81 81 0 0 0 12-3c2.3-1 4.2-2.5 7-3h1q1.5-1.7 4-2h1c1.9-1.5 3.6-2.2 6-3l3-1c4.1-2.3 8.4-5.2 13-7 0 0 .6.2 1 0 1.5-2.4 6.3-5 9-6 0 0 .6.2 1 0 5.3-8.1 17.6-12.5 24.8-20.2C439.9 144 445 133 452 126v-1a12 12 0 0 1 2-5c2.1-2.2 8.9-1 12-1q2 .2 4 0c1-.2 2.3-1.2 4-1h1q2.1-1.5 5-2h1q2.1-1.9 5-3s.6.2 1 0c9-9.3 18-15.4 23-28 1.1-2.8 3.5-6.4 4-9 .2-1 .2-3 0-4-1.5-6-12.3-2.4-15.7 2.3S484.7 80 479 80h-7c-7.8 4.3-19.3 5.7-23 16a37 37 0 0 0-22-24c-1.5-.5-2.5-.7-4-1-2.1-.5-3.6-.2-5-2h-1a22 22 0 0 1-12-8c-2-2.9-3.4-6.5-6-9h-1c-3.9-.6-6.1 1-8 4m-181 45h1c2.2-.2 4.5-.3 6 1h1q2.5-.5 4 1h1a33 33 0 0 1 17 7h1c4.4 1 8.2 4.1 12 6 2.1 1 4.1 1.5 6 3h1c4 1 8.9 3.5 12 6h1c4 1 8.9 3.5 12 6h1c4 1 8.9 3.5 12 6h1a61 61 0 0 1 21 10h1c3.5.8 7.3 2.9 10 5h1c6.1 1.4 12.3 5 18 7 1.8.4 3 .8 5 1 1.8.2 3.7.8 5 1q2.5-.5 4 1h6c2.5 0 4 .3 6 1h3q-.7 2.1-3 2a46 46 0 0 1-16 7l-10 3c-2 .8-3.4 1.9-6 2h-1c-2.6 2.1-7.5 3-11 3h-1c-3.1 2.5-10.7 3.5-15 3h-1c-1.5 1.3-3.9 1.2-6 1-1 .2-2.4 1-4 1h-11c-3.8.4-8.3.4-12 0h-9c-2.3 0-4.3-.7-6-1h-3c-1.8 0-2.9-.7-4-1-3.5-.8-7-.7-10-2h-1c-4.1-.7-9.8-1.4-13-4h-1q-4-.6-7-3h-1q-2.5-.2-4-2h-1q-3.4-.9-6-3h-1c-7.2-1.7-13.3-5.9-20.2-8.8-7-2.8-16.2-4.3-22.8-7.2h-11c-14 0-28.9.3-42-1-2.3 0-4.8.3-7 0a6 6 0 0 1-5-5c-1.8-4.8-.4-10.4 0-15 0-4.3-.4-8.7 0-13 .2-3.2 2.2-7.3 4-10q2-3 5-5c2.1-2 5.4-2.3 8-3 15.6-3.9 36.3-1 53-1 5.2 0 12-.5 17 0s12.2-1.8 16 1Z"></path>
-        </svg>
-        <span class="logo-text">ORCANOX</span>
-      </a>
-      <div class="nav-links">
-        <a href="#riwaq" class="nav-link">Riwaq</a>
-        <a href="#services" class="nav-link">Products</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </div>
-      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orcanox — Riwaq Agent & Real Products</title>
+<meta name="description" content="Orcanox is a solo studio building Riwaq, a governed continuously living AI agent, plus live SaaS products and 76 digital kits.">
+<link rel="icon" href="data:image/jpeg;base64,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"><style>
+:root{--bg:#0B0F19;--panel:#101827;--panel2:#0E1626;--line:#22304A;--text:#E6EDF3;--muted:#9FB0C3;--cyan:#22D3EE;--emerald:#00C896;--amber:#F2B880}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans Arabic',sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(11,15,25,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;gap:26px;height:66px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.14em}
+.brand img{width:38px;height:38px;border-radius:50%}.nav nav{display:flex;gap:24px;margin-inline-start:auto;color:var(--muted);font-size:15px}
+.nav nav a:hover{color:var(--cyan)}.lang{border:1px solid var(--line);border-radius:999px;padding:5px 14px;background:transparent;color:var(--text);cursor:pointer;font:inherit;font-size:14px}
+.lang:hover{border-color:var(--cyan);color:var(--cyan)}
+.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:5px 14px;color:var(--cyan);font-size:13.5px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--emerald);box-shadow:0 0 10px var(--emerald)}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(38px,5.2vw,62px);line-height:1.12;margin:22px 0 18px;font-weight:700}
+.lead{color:var(--muted);font-size:18px;max-width:56ch;margin:0 0 30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}.btn{padding:13px 24px;border-radius:12px;font-weight:700;font-size:15.5px;border:1px solid var(--line)}
+.btn.primary{background:var(--emerald);color:#06121F;border-color:transparent}.btn.primary:hover{background:var(--cyan)}
+.btn.ghost:hover{border-color:var(--cyan);color:var(--cyan)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px;border-top:1px solid var(--line);padding-top:26px}
+.stat b{font-size:30px;display:block;line-height:1.1}.stat span{color:var(--muted);font-size:14px}.stat b em{font-style:normal;color:var(--cyan)}
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px}
+.diagram h3{margin:0 0 4px;font-size:13px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.step{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:14px;background:var(--panel2)}
+.step.hot{border-color:var(--emerald)}.step b{font-size:17px}.step p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
+.step .tag{float:inline-end;color:var(--amber);font-size:12.5px}.arrow{text-align:center;color:var(--muted);margin-top:10px}
+section{padding:58px 0;border-top:1px solid var(--line)}
+h2{font-family:Georgia,serif;font-size:clamp(30px,3.6vw,42px);margin:0 0 10px}
+.sub{color:var(--muted);max-width:62ch;margin:0 0 34px;font-size:16.5px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{color:var(--muted);margin:0;font-size:15px}
+.card .tag{float:inline-end;color:var(--cyan);font-size:12.5px;letter-spacing:.08em}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.tab{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:10px;padding:9px 16px;cursor:pointer;font:inherit;font-size:14.5px}
+.tab.on{background:var(--emerald);color:#06121F;font-weight:700;border-color:transparent}
+.logcard{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px}
+.logcard h3{font-family:Georgia,serif;font-size:26px;margin:6px 0 18px}
+.loggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.loggrid h4{margin:0 0 6px;color:var(--cyan);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.loggrid p{margin:0;color:var(--muted);font-size:15px}.meta{color:var(--muted);font-size:13.5px}
+.pill{display:inline-block;border-radius:999px;padding:3px 12px;font-size:12.5px;font-weight:700}
+.pill.ok{background:rgba(0,200,150,.16);color:var(--emerald)}.pill.no{background:rgba(244,114,114,.16);color:#F47272}.pill.wait{background:rgba(242,184,128,.16);color:var(--amber)}
+.sliderhead{display:flex;align-items:end;justify-content:space-between;gap:20px}
+.arrows{display:flex;gap:8px}.arrows button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;font-size:18px}
+.arrows button:hover{border-color:var(--cyan);color:var(--cyan)}
+.slider{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;scrollbar-width:thin}
+.work{flex:0 0 330px;scroll-snap-align:start;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.work img{width:100%;aspect-ratio:8/5;object-fit:cover;display:block}
+.work .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.work h3{margin:0;font-size:17.5px;line-height:1.35}.work p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
+.work .foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:13px;font-size:14px}
+.work .foot .go{color:var(--cyan);font-weight:700}.price{color:var(--amber);font-weight:800}
+.cover{aspect-ratio:8/5;padding:20px 22px;display:flex;flex-direction:column;background:radial-gradient(340px 170px at 88% -10%,var(--accbg),transparent),linear-gradient(150deg,#12203A,#0B0F19);border-bottom:3px solid var(--acc)}
+.cover .chead{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;font-size:13px}
+.cover .chead .cico{width:34px;height:34px;border-radius:50%;background-size:cover;background-image:url(data:image/jpeg;base64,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)}
+.cover .ccat{color:var(--acc);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+.cover h4{font-family:Georgia,serif;font-size:25px;line-height:1.25;margin:auto 0 14px;font-weight:700}
+.cover .cprice{align-self:flex-start;background:var(--acc);color:#07121F;font-weight:800;border-radius:999px;padding:4px 14px;font-size:14px}
+.livebadge{height:165px;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:30px;text-align:center;padding:0 24px;background:radial-gradient(420px 200px at 85% -10%,rgba(34,211,238,.28),transparent),linear-gradient(150deg,#12203A,#0B0F19);border-bottom:1px solid var(--line)}
+.viewall{display:inline-block;margin-top:8px;color:var(--cyan);font-weight:700}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.search{width:100%;max-width:440px;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--text);padding:12px 16px;font:inherit;margin-bottom:26px}
+.catalog{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.catalog .work{flex:none}
+.count{color:var(--muted);margin-bottom:18px}
+footer{border-top:1px solid var(--line);padding:38px 0 48px;color:var(--muted)}
+.footgrid{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap}
+footer a:hover{color:var(--cyan)}.footlinks{display:flex;gap:22px;flex-wrap:wrap}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:44px}.grid3,.catalog,.loggrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.nav nav{display:none}.work{flex-basis:82vw}}
+</style></head><body>
 
-  <!-- Hero Section: Riwaq, the flagship product -->
-  <section class="hero" id="riwaq">
-    <div class="hero-bg">
-      <div class="gradient-orb orb-1"></div>
-      <div class="gradient-orb orb-2"></div>
-      <div class="gradient-orb orb-3"></div>
-    </div>
-    <div class="container hero-content">
-      <img src="riwaq-logo.svg" alt="Riwaq logo" class="riwaq-logo" width="120" height="120">
-      <div class="hero-badge">Flagship Product · Live Now</div>
-      <h1 class="hero-title">Riwaq <span class="gradient-text">Agent</span></h1>
-      <p class="hero-subtitle">
-        A governed, continuously living AI agent. It chooses what to learn and build,
-        keeps long-term memory, and earns under human supervision — without ever taking
-        control away from its owner.
-      </p>
-      <div class="hero-actions">
-        <a href="https://muse.ai/s/lm-riwq-xhe70xkqxqnxoxdv/sCAwkaiJkI8djVKb7iOmgGs3eLJ7M3GCvQuDX9fjPuc" target="_blank" rel="noopener" class="btn btn-primary">Enter His Public World</a>
-        <a href="https://github.com/Nabilkarem911/riwaq-agent" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-      </div>
-      <div class="hero-stats riwaq-stats">
-        <div class="stat"><span class="stat-number" id="riwaqPulses">65</span><span class="stat-label">live pulses and counting</span></div>
-        <div class="stat"><span class="stat-number">6</span><span class="stat-label">sandbox-tested tools</span></div>
-        <div class="stat"><span class="stat-number">239</span><span class="stat-label">passing tests</span></div>
-        <div class="stat"><span class="stat-number">3/4</span><span class="stat-label">research lab stage</span></div>
-      </div>
-    </div>
-  </section>
+<header><div class="wrap nav">
+<a class="brand" href="index.html"><img src="data:image/jpeg;base64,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" alt="Orcanox emblem">ORCANOX</a>
+<nav>
+<a href="index.html#riwaq" data-en="Riwaq" data-ar="رِواق">Riwaq</a>
+<a href="index.html#governance" data-en="Governance" data-ar="الحوكمة">Governance</a>
+<a href="index.html#log" data-en="Autonomy Log" data-ar="سجل الاستقلالية">Autonomy Log</a>
+<a href="works.html" data-en="Works" data-ar="الأعمال">Works</a>
+<a href="mailto:nabil@orcanox.xyz" data-en="Contact" data-ar="تواصل">Contact</a>
+</nav>
+<button class="lang" id="langBtn">عربي</button>
+</div></header>
+<main class="wrap">
+<div class="hero" id="riwaq">
+<div>
+<span class="badge"><span class="dot"></span><span data-en="Flagship Research Agent · Live Now" data-ar="وكيل بحثي أساسي · حي الآن">Flagship Research Agent · Live Now</span></span>
+<h1 data-en="A governed AI agent that learns and proposes — while the human holds the key." data-ar="وكيل ذكاء اصطناعي محكوم يتعلّم ويقترح — بينما يمسك الإنسان بالمفتاح.">A governed AI agent that learns and proposes — while the human holds the key.</h1>
+<p class="lead" data-en="Riwaq operates continuously inside his own sandboxed world with long-term memory, verified tools, and a decentralized identity. Every outward action waits for his owner’s approval." data-ar="يعمل رِواق باستمرار داخل عالمه المعزول بذاكرة طويلة المدى وأدوات موثّقة وهوية لامركزية. وكل خطوة خارجية تنتظر موافقة صاحبه.">Riwaq operates continuously inside his own sandboxed world with long-term memory, verified tools, and a decentralized identity. Every outward action waits for his owner’s approval.</p>
+<div class="cta">
+<a class="btn primary" href="works.html" data-en="Explore the works" data-ar="استكشف الأعمال">Explore the works</a>
+<a class="btn ghost" href="#log" data-en="Inspect the autonomy log" data-ar="افحص سجل الاستقلالية">Inspect the autonomy log</a>
+</div>
+<div class="stats">
+<div class="stat"><b>87<em>+</em></b><span data-en="Live pulses" data-ar="نبضة حية">Live pulses</span></div>
+<div class="stat"><b>44</b><span data-en="World pieces built" data-ar="قطعة بناها في عالمه">World pieces built</span></div>
+<div class="stat"><b>239</b><span data-en="Passing tests" data-ar="اختبارًا ناجحًا">Passing tests</span></div>
+<div class="stat"><b><em>3/4</em></b><span data-en="Lab stage" data-ar="مرحلة المختبر">Lab stage</span></div>
+</div></div>
+<div class="diagram">
+<h3 data-en="Governance architecture" data-ar="معمارية الحوكمة">Governance architecture</h3>
+<div class="step"><span class="tag" data-en="Free inside" data-ar="حر بالداخل">Free inside</span><b>1. <span data-en="Autonomous World" data-ar="عالم مستقل">Autonomous World</span></b>
+<p data-en="Chooses what to research, runs sandbox tests, and stores long-term memory." data-ar="يختار ما يبحثه، ويجري اختبارات معزولة، ويحفظ ذاكرة طويلة المدى.">Chooses what to research, runs sandbox tests, and stores long-term memory.</p></div>
+<div class="arrow">↓</div>
+<div class="step hot"><span class="tag" data-en="Key stays human" data-ar="المفتاح بيد الإنسان">Key stays human</span><b>2. <span data-en="Human Approval Gate" data-ar="بوابة موافقة الإنسان">Human Approval Gate</span></b>
+<p data-en="Spending, publishing, and external outreach are blocked until owner sign-off." data-ar="الصرف والنشر والتواصل الخارجي محظورة حتى يعتمدها الصاحب.">Spending, publishing, and external outreach are blocked until owner sign-off.</p></div>
+<div class="arrow">↓</div>
+<div class="step"><span class="tag">#87+</span><b>3. <span data-en="Verifiable Pulse Log" data-ar="سجل نبضات قابل للتحقق">Verifiable Pulse Log</span></b>
+<p data-en="Every approved, pending, or rejected proposal is recorded with timestamps." data-ar="كل اقتراح معتمد أو معلّق أو مرفوض مسجّل بتوقيته.">Every approved, pending, or rejected proposal is recorded with timestamps.</p></div>
+</div></div>
 
-  <!-- Governance Section -->
-  <section class="governance" id="governance">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Governance by Design</span>
-        <h2 class="section-title">Free Inside His World. <span class="gradient-text">The Key Stays Human.</span></h2>
-        <p class="section-desc">Riwaq acts on his own inside his world. Every outward step needs his owner's approval.</p>
-      </div>
-      <div class="platform-grid">
-        <div class="platform-card"><div class="platform-number">01</div><h4>His Own Identity</h4><p>Riwaq holds his own decentralized identity (DID) via Terminal 3, minted live alongside owner and organisation DIDs.</p></div>
-        <div class="platform-card"><div class="platform-number">02</div><h4>Read-Only Delegation</h4><p>The owner signed a scoped delegation for exactly one function — <code>check</code> — for 30 days, with zero egress hosts. Yes/no answers, billed to Riwaq.</p></div>
-        <div class="platform-card"><div class="platform-number">03</div><h4>Human-Only Actions</h4><p>Spending, submitting applications, publishing and contacting people are human-only, forever. Raw private data never leaves the vault.</p></div>
-      </div>
-      <!-- Autonomy Log: dated record, updated manually — not a live feed -->
-      <div class="autonomy-log" id="autonomy-log">
-        <div class="autonomy-head">
-          <div>
-            <span class="section-tag">Autonomy Log</span>
-            <h3 class="autonomy-title">Learned. Proposed. <span class="gradient-text">Decided by a Human.</span></h3>
-            <p class="autonomy-desc">Four real entries from Riwaq&rsquo;s record. He learns and proposes on his own; every outward step waits for his owner&rsquo;s decision &mdash; including the ones that were stopped.</p>
-          </div>
-          <span class="autonomy-updated">Updated 25 Dec 2026</span>
-        </div>
-        <div class="autonomy-grid">
-          <article class="autonomy-card is-approved">
-            <div class="autonomy-meta"><span>25 Dec 2026 &middot; Pulse 68</span><span class="autonomy-status status-approved">Approved</span></div>
-            <h4>Product draft approved &mdash; as a draft only</h4>
-            <dl class="autonomy-stages">
-              <div><dt>Learned</dt><dd>Riwaq learned his self-test must use a case whose exact result he knows, with no guessing (pulse 67), and admitted his piece records were not documented enough to compare numbers honestly.</dd></div>
-              <div><dt>Built or proposed</dt><dd>He prepared product draft #2, &lsquo;Arabic Writing Measurement Bundle &mdash; Updated (2)&rsquo;, from tested tools and his completed lab report, proposed at $23.</dd></div>
-              <div><dt>Human decision</dt><dd>Approved by Nabil as a draft only on 25 Dec 2026. No sale and no publishing.</dd></div>
-            </dl>
-          </article>
-          <article class="autonomy-card is-rejected">
-            <div class="autonomy-meta"><span>25 Dec 2026 &middot; Pulse 67</span><span class="autonomy-status status-rejected">Rejected</span></div>
-            <h4><code>compare_two</code> stopped at the safety gate</h4>
-            <dl class="autonomy-stages">
-              <div><dt>Learned</dt><dd>Riwaq tried to compare two pieces with his <code>quality_score</code> tool and iterated four times in the sandbox.</dd></div>
-              <div><dt>Built or proposed</dt><dd>He proposed a new tool, <code>compare_two</code>, to run the comparison.</dd></div>
-              <div><dt>Human decision</dt><dd>Rejected by the safety gate: its self-test failed in the sandbox, so the tool was never approved or run for real.</dd></div>
-            </dl>
-          </article>
-          <article class="autonomy-card is-pending">
-            <div class="autonomy-meta"><span>24 Dec 2026 &middot; Pulse 57</span><span class="autonomy-status status-pending">Pending</span></div>
-            <h4>Paid open-source contributions &mdash; verification only</h4>
-            <dl class="autonomy-stages">
-              <div><dt>Learned</dt><dd>Riwaq found a GitHub list of open-source projects that pay contributors, and said plainly the source did not state identity terms.</dd></div>
-              <div><dt>Built or proposed</dt><dd>He recorded it as an unverified opportunity and prepared no application draft.</dd></div>
-              <div><dt>Human decision</dt><dd>Pending: Nabil approved follow-up and verification only from the dashboard. Any application needs a separate decision.</dd></div>
-            </dl>
-          </article>
-          <article class="autonomy-card is-approved">
-            <div class="autonomy-meta"><span>21 Dec 2026 &middot; Pulse 57</span><span class="autonomy-status status-approved">Approved</span></div>
-            <h4>Terminal 3 read-only delegation</h4>
-            <dl class="autonomy-stages">
-              <div><dt>Learned</dt><dd>Riwaq discovered the Terminal 3 agent micro-grant himself and verified it before drafting anything.</dd></div>
-              <div><dt>Built or proposed</dt><dd>A governed integration was built: Riwaq has his own DID, and the owner signed a read-only &lsquo;check&rsquo; delegation for 30 days with no outbound ports.</dd></div>
-              <div><dt>Human decision</dt><dd>Approved and submitted by Nabil on 21 Dec 2026. Spending, applying, publishing, and contacting people stay human-only actions.</dd></div>
-            </dl>
-          </article>
-        </div>
-        <p class="autonomy-note">A dated record, updated by hand &mdash; not a live feed. Nothing here was sold, published, or submitted without a human decision.</p>
-      </div>
-    </div>
-  </section>
+<section id="governance">
+<h2 data-en="Governance by Design" data-ar="الحوكمة بالتصميم">Governance by Design</h2>
+<p class="sub" data-en="Free inside his world. Every outward step requires explicit human authorization." data-ar="حر داخل عالمه. وكل خطوة خارجية تتطلب إذنًا بشريًا صريحًا.">Free inside his world. Every outward step requires explicit human authorization.</p>
+<div class="grid3">
+<div class="card"><span class="tag">DID</span><h3 data-en="His Own Identity" data-ar="هويته الخاصة">His Own Identity</h3>
+<p data-en="Riwaq holds his own decentralized identity via Terminal 3, minted live alongside owner and organization DIDs." data-ar="يمتلك رِواق هويته اللامركزية عبر Terminal 3، صدرت حيًا بجانب هويتي الصاحب والمؤسسة.">Riwaq holds his own decentralized identity via Terminal 3, minted live alongside owner and organization DIDs.</p></div>
+<div class="card"><span class="tag">30 DAYS</span><h3 data-en="Read-Only Delegation" data-ar="تفويض للقراءة فقط">Read-Only Delegation</h3>
+<p data-en="Scoped delegation for a single check function with zero egress hosts. Auditable yes/no answers billed to Riwaq." data-ar="تفويض محدود لدالة تحقق واحدة بلا أي منفذ خروج. إجابات نعم/لا قابلة للتدقيق وتُحسب على رِواق.">Scoped delegation for a single check function with zero egress hosts. Auditable yes/no answers billed to Riwaq.</p></div>
+<div class="card"><span class="tag">LOCKED</span><h3 data-en="Human-Only Actions" data-ar="أفعال للإنسان فقط">Human-Only Actions</h3>
+<p data-en="Spending, submitting applications, publishing, and contacting people stay human-only forever. Raw data stays in the vault." data-ar="الصرف وتقديم الطلبات والنشر والتواصل مع الناس للإنسان فقط للأبد. والبيانات الخام تبقى في الخزنة.">Spending, submitting applications, publishing, and contacting people stay human-only forever. Raw data stays in the vault.</p></div>
+</div></section>
 
-  <!-- Services Section -->
-  <section class="services" id="services">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Also from Orcanox</span>
-        <h2 class="section-title">More Live <span class="gradient-text">Products</span></h2>
-        <p class="section-desc">Riwaq is the flagship. These Orcanox products run alongside it, each linking to a live deployment.</p>
-      </div>
-      <div class="services-grid">
-        <div class="service-card" data-delay="0">
-          <div class="service-icon agent-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a4 4 0 014 4c0 2-2 3-2 5h-4c0-2-2-3-2-5a4 4 0 014-4z"/><path d="M7 15c0-2 2-3 2-5h6c0 2 2 3 2 5"/><path d="M5 22a7 7 0 0114 0"/></svg>
-          </div>
-          <h3>Agent Gateway</h3>
-          <p>AI agents that read, remember and search the web — behind one unified API.</p>
-          <a href="https://agents.orcanox.xyz" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-size:14px;color:inherit;opacity:.85;text-decoration:none;border-bottom:1px solid currentColor">agents.orcanox.xyz →</a>
-        </div>
-        <div class="service-card" data-delay="100">
-          <div class="service-icon infra-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
-          </div>
-          <h3>Smart Cloud Screen</h3>
-          <p>Cloud digital signage — manage and control display screens remotely.</p>
-          <a href="https://smart.orcanox.xyz" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-size:14px;color:inherit;opacity:.85;text-decoration:none;border-bottom:1px solid currentColor">smart.orcanox.xyz →</a>
-        </div>
-        <div class="service-card" data-delay="200">
-          <div class="service-icon tawzino-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 17h16"/><path d="M5 17a7 7 0 0114 0"/><path d="M12 10V8"/><path d="M10 8h4"/><path d="M3 20h18"/></svg>
-          </div>
-          <h3>Tawzino</h3>
-          <p>Arabic restaurant operating platform — QR menu and ordering, dynamic QR, customer pager, cloud screens, kitchen display and daily sales reports in one system.</p>
-          <a href="https://tawzino.cv" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-size:14px;color:inherit;opacity:.85;text-decoration:none;border-bottom:1px solid currentColor">tawzino.cv →</a>
-        </div>
-        <div class="service-card" data-delay="400">
-          <div class="service-icon ocr-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 9h6M7 13h10M7 17h4"/></svg>
-          </div>
-          <h3>Font Library</h3>
-          <p>Arabic font library — preview every face and download it locally.</p>
-          <a href="https://fonts.orcanox.xyz" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-size:14px;color:inherit;opacity:.85;text-decoration:none;border-bottom:1px solid currentColor">fonts.orcanox.xyz →</a>
-        </div>
-        <div class="service-card" data-delay="600">
-          <div class="service-icon agent-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
-          </div>
-          <h3>InferMesh</h3>
-          <p>NEXUS console for running and monitoring inference workloads.</p>
-          <a href="https://infermesh.orcanox.xyz" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-size:14px;color:inherit;opacity:.85;text-decoration:none;border-bottom:1px solid currentColor">infermesh.orcanox.xyz →</a>
-        </div>
-        <div class="service-card" data-delay="700">
-          <div class="service-icon api-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
-          </div>
-          <h3>Smart Business Page</h3>
-          <p>A live business page for restaurants and shops — menu, hours, contact.</p>
-          <a href="https://menu.orcanox.xyz" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-size:14px;color:inherit;opacity:.85;text-decoration:none;border-bottom:1px solid currentColor">menu.orcanox.xyz →</a>
-        </div>
-        <div class="service-card" data-delay="800">
-          <div class="service-icon pager-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 6h4M10 10h4M10 14h4"/><path d="M3 7c-.6.9-1 2-1 3s.4 2.1 1 3"/><path d="M21 7c.6.9 1 2 1 3s-.4 2.1-1 3"/></svg>
-          </div>
-          <h3>Cloud Pager</h3>
-          <p>Digital pager for restaurants — the guest scans a QR and their phone rings the moment the order is ready.</p>
-          <a href="https://pager.orcanox.xyz" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-size:14px;color:inherit;opacity:.85;text-decoration:none;border-bottom:1px solid currentColor">pager.orcanox.xyz →</a>
-        </div>
-        <div class="service-card" data-delay="900">
-          <div class="service-icon qr-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3M14 20h3M20 20h1"/></svg>
-          </div>
-          <h3>ORCA QR</h3>
-          <p>Dynamic QR platform — editable destinations, scan analytics, custom domains and a public API on qrtk.cc short links.</p>
-          <a href="https://app.orcanox.xyz" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-size:14px;color:inherit;opacity:.85;text-decoration:none;border-bottom:1px solid currentColor">app.orcanox.xyz →</a>
-        </div>
-        <div class="service-card" data-delay="1000">
-          <div class="service-icon invite-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 7l10 7L22 7"/><path d="M8 15h3"/></svg>
-          </div>
-          <h3>Invite Studio</h3>
-          <p>Digital invitations — a designer per event, personal guest links, RSVP tracking and QR check-in tickets.</p>
-          <a href="https://invites.orcanox.xyz" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-size:14px;color:inherit;opacity:.85;text-decoration:none;border-bottom:1px solid currentColor">invites.orcanox.xyz →</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="log">
+<h2 data-en="Autonomy Log" data-ar="سجل الاستقلالية">Autonomy Log</h2>
+<p class="sub"><span data-en="Learned. Proposed. Decided by a human — including the actions that were stopped. A dated record, updated by hand — not a live feed." data-ar="تعلّم. اقترح. قرّر الإنسان — بما فيها الأفعال التي أُوقفت. سجل مؤرّخ يُحدّث يدويًا — وليس بثًا مباشرًا.">Learned. Proposed. Decided by a human — including the actions that were stopped. A dated record, updated by hand — not a live feed.</span>
+<br><span class="meta" data-en="Record updated 25 Dec 2026 · pulses continue daily" data-ar="السجل محدّث في 25 ديسمبر 2026 · النبضات مستمرة يوميًا">Record updated 25 Dec 2026 · pulses continue daily</span></p>
+<div class="tabs"><button class="tab on" data-log="68">Pulse 68 · Approved</button><button class="tab" data-log="67">Pulse 67 · Rejected</button><button class="tab" data-log="57p">Pulse 57 · Pending</button><button class="tab" data-log="57d">Pulse 57 · Approved</button></div>
+<div class="logcard"><div class="logpane" id="log-68" >
+<span class="meta">25 Dec 2026 · Pulse 68</span> <span class="pill ok">Approved · Draft only</span><h3>Product draft approved — as a draft only</h3>
+<div class="loggrid"><div><h4>Learned</h4><p>Self-tests must use a case whose exact result is known, with no guessing (pulse 67), and undocumented records cannot be compared.</p></div>
+<div><h4>Built or proposed</h4><p>Prepared product draft #2, “Arabic Writing Measurement Bundle — Updated (2)”, from tested tools and a completed lab report, proposed at $23.</p></div>
+<div><h4>Human decision</h4><p>Approved by Nabil as a draft only on 25 Dec 2026. No sale and no publishing.</p></div></div></div><div class="logpane" id="log-67" hidden>
+<span class="meta">25 Dec 2026 · Pulse 67</span> <span class="pill no">Rejected</span><h3>compare_two stopped at the safety gate</h3>
+<div class="loggrid"><div><h4>Learned</h4><p>Riwaq tried to compare two pieces with his quality_score tool and iterated four times in the sandbox.</p></div>
+<div><h4>Built or proposed</h4><p>He proposed a new tool, compare_two, to run the comparison.</p></div>
+<div><h4>Human decision</h4><p>Rejected by the safety gate: its self-test failed in the sandbox, so the tool was never approved or run for real.</p></div></div></div><div class="logpane" id="log-57p" hidden>
+<span class="meta">24 Dec 2026 · Pulse 57</span> <span class="pill wait">Pending</span><h3>Paid open-source contributions — verification only</h3>
+<div class="loggrid"><div><h4>Learned</h4><p>Riwaq found a GitHub list of open-source projects that pay contributors, and said plainly the source did not state identity terms.</p></div>
+<div><h4>Built or proposed</h4><p>He recorded it as an unverified opportunity and prepared no application draft.</p></div>
+<div><h4>Human decision</h4><p>Pending: Nabil approved follow-up and verification only from the dashboard. Any application needs a separate decision.</p></div></div></div><div class="logpane" id="log-57d" hidden>
+<span class="meta">21 Dec 2026 · Pulse 57</span> <span class="pill ok">Approved</span><h3>Terminal 3 read-only delegation</h3>
+<div class="loggrid"><div><h4>Learned</h4><p>Riwaq discovered the Terminal 3 agent micro-grant himself and verified it before drafting anything.</p></div>
+<div><h4>Built or proposed</h4><p>A governed integration was built: Riwaq has his own DID, and the owner signed a read-only “check” delegation for 30 days with no outbound ports.</p></div>
+<div><h4>Human decision</h4><p>Approved and submitted by Nabil on 21 Dec 2026. Spending, applying, publishing, and contacting people stay human-only actions.</p></div></div></div></div>
+</section>
 
-  <!-- About Section -->
-  <section class="about" id="about">
-    <div class="container">
-      <div class="about-content">
-        <div class="about-text">
-          <span class="section-tag">About</span>
-          <h2 class="section-title">One Builder, <span class="gradient-text">Real Products</span></h2>
-          <p>Orcanox is a solo studio. Everything on this page is designed, built and hosted in-house — no agencies, no resellers, no rented infrastructure.</p>
-          <p>Every product above is deployed and running right now. If it isn't live, it isn't listed.</p>
-          <div class="about-features">
-            <div class="about-feature">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
-              <span>Self-hosted infrastructure</span>
-            </div>
-            <div class="about-feature">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
-              <span>Products, not promises</span>
-            </div>
-            <div class="about-feature">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
-              <span>No third-party tracking on this site</span>
-            </div>
-          </div>
-        </div>
-        <div class="about-stats">
-          <div class="about-stat-card">
-            <span class="about-stat-number">9</span>
-            <span class="about-stat-label">Live products</span>
-          </div>
-          <div class="about-stat-card">
-            <span class="about-stat-number">100%</span>
-            <span class="about-stat-label">Self-hosted</span>
-          </div>
-          <div class="about-stat-card">
-            <span class="about-stat-number">0</span>
-            <span class="about-stat-label">Third-party trackers</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="works">
+<div class="sliderhead"><div>
+<h2 data-en="Live Works" data-ar="أعمال حية">Live Works</h2>
+<p class="sub" style="margin-bottom:10px"><span data-en="10 deployments running in production right now, designed and self-hosted in-house." data-ar="10 منتجات تعمل في الإنتاج الآن، مصممة ومستضافة ذاتيًا بالكامل.">10 deployments running in production right now, designed and self-hosted in-house.</span></p></div>
+<div class="arrows"><button data-slide="liveSlider" data-dir="-1" aria-label="Previous">←</button><button data-slide="liveSlider" data-dir="1" aria-label="Next">→</button></div></div>
+<div class="slider" id="liveSlider"><article class="work"><div class="livebadge">Riwaq Agent</div>
+<div class="body"><span class="meta" style="color:var(--cyan)">Flagship</span>
+<p>Governed, continuously living AI agent with long-term memory, DID identity, and human-only approval gates.</p><div class="foot"><span class="meta">orcanox.xyz</span>
+<a class="go" href="https://orcanox.xyz" target="_blank" rel="noopener" data-en="Open ↗" data-ar="افتح ↗">Open ↗</a></div></div></article><article class="work"><div class="livebadge">Tawzino</div>
+<div class="body"><span class="meta" style="color:var(--cyan)">Live SaaS</span>
+<p>Arabic restaurant operating platform: QR menu and ordering, dynamic QR, customer pager, cloud screens, kitchen display, and daily sales.</p><div class="foot"><span class="meta">tawzino.cv</span>
+<a class="go" href="https://tawzino.cv" target="_blank" rel="noopener" data-en="Open ↗" data-ar="افتح ↗">Open ↗</a></div></div></article><article class="work"><div class="livebadge">Agent Gateway</div>
+<div class="body"><span class="meta" style="color:var(--cyan)">AI Infrastructure</span>
+<p>AI agents that read, remember, and search the web, unified behind one self-hosted API.</p><div class="foot"><span class="meta">agents.orcanox.xyz</span>
+<a class="go" href="https://agents.orcanox.xyz" target="_blank" rel="noopener" data-en="Open ↗" data-ar="افتح ↗">Open ↗</a></div></div></article><article class="work"><div class="livebadge">InferMesh</div>
+<div class="body"><span class="meta" style="color:var(--cyan)">AI Infrastructure</span>
+<p>NEXUS console for running, routing, and monitoring self-hosted inference workloads.</p><div class="foot"><span class="meta">infermesh.orcanox.xyz</span>
+<a class="go" href="https://infermesh.orcanox.xyz" target="_blank" rel="noopener" data-en="Open ↗" data-ar="افتح ↗">Open ↗</a></div></div></article><article class="work"><div class="livebadge">Smart Cloud Screen</div>
+<div class="body"><span class="meta" style="color:var(--cyan)">Live SaaS</span>
+<p>Cloud digital signage to manage, schedule, and control display screens remotely.</p><div class="foot"><span class="meta">smart.orcanox.xyz</span>
+<a class="go" href="https://smart.orcanox.xyz" target="_blank" rel="noopener" data-en="Open ↗" data-ar="افتح ↗">Open ↗</a></div></div></article><article class="work"><div class="livebadge">ORCA QR</div>
+<div class="body"><span class="meta" style="color:var(--cyan)">Live SaaS</span>
+<p>Dynamic QR platform with editable destinations, scan analytics, custom domains, and qrtk.cc short links.</p><div class="foot"><span class="meta">app.orcanox.xyz</span>
+<a class="go" href="https://app.orcanox.xyz" target="_blank" rel="noopener" data-en="Open ↗" data-ar="افتح ↗">Open ↗</a></div></div></article><article class="work"><div class="livebadge">Smart Business Page</div>
+<div class="body"><span class="meta" style="color:var(--cyan)">Live SaaS</span>
+<p>Fast, live business page for restaurants and local shops: menu, opening hours, and direct contact.</p><div class="foot"><span class="meta">menu.orcanox.xyz</span>
+<a class="go" href="https://menu.orcanox.xyz" target="_blank" rel="noopener" data-en="Open ↗" data-ar="افتح ↗">Open ↗</a></div></div></article><article class="work"><div class="livebadge">Cloud Pager</div>
+<div class="body"><span class="meta" style="color:var(--cyan)">Live SaaS</span>
+<p>Digital pager for restaurants: guests scan a QR code and their phone rings the moment the order is ready.</p><div class="foot"><span class="meta">pager.orcanox.xyz</span>
+<a class="go" href="https://pager.orcanox.xyz" target="_blank" rel="noopener" data-en="Open ↗" data-ar="افتح ↗">Open ↗</a></div></div></article><article class="work"><div class="livebadge">Invite Studio</div>
+<div class="body"><span class="meta" style="color:var(--cyan)">Live SaaS</span>
+<p>Digital event invitations with personal guest links, RSVP tracking, and QR check-in tickets.</p><div class="foot"><span class="meta">invites.orcanox.xyz</span>
+<a class="go" href="https://invites.orcanox.xyz" target="_blank" rel="noopener" data-en="Open ↗" data-ar="افتح ↗">Open ↗</a></div></div></article><article class="work"><div class="livebadge">Font Library</div>
+<div class="body"><span class="meta" style="color:var(--cyan)">Live SaaS</span>
+<p>Arabic font library: preview every typeface live in the browser and download it locally.</p><div class="foot"><span class="meta">fonts.orcanox.xyz</span>
+<a class="go" href="https://fonts.orcanox.xyz" target="_blank" rel="noopener" data-en="Open ↗" data-ar="افتح ↗">Open ↗</a></div></div></article></div>
+</section>
 
-  <!-- Contact Section -->
-  <section class="contact" id="contact">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Get In Touch</span>
-        <h2 class="section-title">Let's Build <span class="gradient-text">Together</span></h2>
-        <p class="section-desc">Have a project in mind or want to learn more about Orcanox? We'd love to hear from you.</p>
-      </div>
-      <div class="contact-links">
-        <a href="https://github.com/Nabilkarem911" target="_blank" rel="noopener" class="contact-link">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-          <span>GitHub</span>
-        </a>
-        <a href="mailto:nabilkarem@gmail.com" class="contact-link">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          <span>Email</span>
-        </a>
-        <a href="https://t.me/NabilKarem" target="_blank" rel="noopener" class="contact-link">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-          <span>Telegram</span>
-        </a>
-      </div>
-    </div>
-  </section>
+<section>
+<div class="sliderhead"><div>
+<h2 data-en="Digital Products on Gumroad" data-ar="منتجات رقمية على Gumroad">Digital Products on Gumroad</h2>
+<p class="sub" style="margin-bottom:10px"><span data-en="76 published kits and starters — from Arabic RTL SaaS foundations to business control kits. Featured first." data-ar="76 منتجًا منشورًا من قوالب وأدوات — من أساسات SaaS عربية إلى أدوات إدارة أعمال. المميز أولًا.">76 published kits and starters — from Arabic RTL SaaS foundations to business control kits. Featured first.</span></p></div>
+<div class="arrows"><button data-slide="gumSlider" data-dir="-1" aria-label="Previous">←</button><button data-slide="gumSlider" data-dir="1" aria-label="Next">→</button></div></div>
+<div class="slider" id="gumSlider"><article class="work" data-cat="Starters &amp; SaaS" data-name="orcanox complete bundle — all 9 kits ($491 value for $179)">
+<div class="cover" style="--acc:#22d3ee;--accbg:#22d3ee40"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Starters &amp; SaaS</span><h4>Orcanox Complete Bundle</h4><span class="cprice">$179 · Gumroad</span></div>
+<div class="body"><h3>Orcanox Complete Bundle</h3><span class="meta">Starters &amp; SaaS</span>
+<div class="foot"><span class="price">$179</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/ttfdju" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Starters &amp; SaaS" data-name="orcanox saas starter — english-first next.js with arabic rtl + dokploy kit">
+<div class="cover" style="--acc:#22d3ee;--accbg:#22d3ee40"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Starters &amp; SaaS</span><h4>Orcanox SaaS Starter</h4><span class="cprice">$99 · Gumroad</span></div>
+<div class="body"><h3>Orcanox SaaS Starter</h3><span class="meta">Starters &amp; SaaS</span>
+<div class="foot"><span class="price">$99</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/ahles" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Starters &amp; SaaS" data-name="ai micro-saas starter — next.js credits, streaming chat and billing">
+<div class="cover" style="--acc:#22d3ee;--accbg:#22d3ee40"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Starters &amp; SaaS</span><h4>AI Micro-SaaS Starter</h4><span class="cprice">$39 · Gumroad</span></div>
+<div class="body"><h3>AI Micro-SaaS Starter</h3><span class="meta">Starters &amp; SaaS</span>
+<div class="foot"><span class="price">$39</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/oewsqb" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Arabic RTL" data-name="restaurant qr menu kit — arabic rtl + english menu with whatsapp ordering">
+<div class="cover" style="--acc:#00c896;--accbg:#00c89640"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Arabic RTL</span><h4>Restaurant QR Menu Kit</h4><span class="cprice">$79 · Gumroad</span></div>
+<div class="body"><h3>Restaurant QR Menu Kit</h3><span class="meta">Arabic RTL</span>
+<div class="foot"><span class="price">$79</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/llkvx" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Arabic RTL" data-name="clinic booking kit — arabic rtl + english appointments with whatsapp confirmation">
+<div class="cover" style="--acc:#00c896;--accbg:#00c89640"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Arabic RTL</span><h4>Clinic Booking Kit</h4><span class="cprice">$79 · Gumroad</span></div>
+<div class="body"><h3>Clinic Booking Kit</h3><span class="meta">Arabic RTL</span>
+<div class="foot"><span class="price">$79</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/szhqxv" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Arabic RTL" data-name="athar — arabic fuzzy search engine (python, no server needed)">
+<div class="cover" style="--acc:#00c896;--accbg:#00c89640"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Arabic RTL</span><h4>Athar</h4><span class="cprice">$49 · Gumroad</span></div>
+<div class="body"><h3>Athar</h3><span class="meta">Arabic RTL</span>
+<div class="foot"><span class="price">$49</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/fsvoay" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Arabic RTL" data-name="small business invoice &amp; inventory kit — arabic rtl + english">
+<div class="cover" style="--acc:#00c896;--accbg:#00c89640"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Arabic RTL</span><h4>Small Business Invoice &amp; Inventory Kit</h4><span class="cprice">$59 · Gumroad</span></div>
+<div class="body"><h3>Small Business Invoice &amp; Inventory Kit</h3><span class="meta">Arabic RTL</span>
+<div class="foot"><span class="price">$59</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/jfbpvx" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Arabic RTL" data-name="arabic rtl dashboard ui kit — react + tailwind components that flip correctly">
+<div class="cover" style="--acc:#00c896;--accbg:#00c89640"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Arabic RTL</span><h4>Arabic RTL Dashboard UI Kit</h4><span class="cprice">$49 · Gumroad</span></div>
+<div class="body"><h3>Arabic RTL Dashboard UI Kit</h3><span class="meta">Arabic RTL</span>
+<div class="foot"><span class="price">$49</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/dpbaut" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Business Kits" data-name="taproom cellar control kit">
+<div class="cover" style="--acc:#f2b880;--accbg:#f2b88040"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Business Kits</span><h4>Taproom Cellar Control Kit</h4><span class="cprice">$39 · Gumroad</span></div>
+<div class="body"><h3>Taproom Cellar Control Kit</h3><span class="meta">Business Kits</span>
+<div class="foot"><span class="price">$39</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/mjtpnv" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Business Kits" data-name="signshop job board — offline order, material, and install tracker for sign shops">
+<div class="cover" style="--acc:#f2b880;--accbg:#f2b88040"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Business Kits</span><h4>SignShop Job Board</h4><span class="cprice">$39 · Gumroad</span></div>
+<div class="body"><h3>SignShop Job Board</h3><span class="meta">Business Kits</span>
+<div class="foot"><span class="price">$39</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/jiqgzqz" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Business Kits" data-name="sparkdesk: contractor job board, quote tracker &amp; materials log">
+<div class="cover" style="--acc:#f2b880;--accbg:#f2b88040"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Business Kits</span><h4>SparkDesk: Contractor Job Board, Quote Tracker &amp; Materials Log</h4><span class="cprice">$39 · Gumroad</span></div>
+<div class="body"><h3>SparkDesk: Contractor Job Board, Quote Tracker &amp; Materials Log</h3><span class="meta">Business Kits</span>
+<div class="foot"><span class="price">$39</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/pytohc" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Business Kits" data-name="bay ledger — job card &amp; vehicle history kit for independent auto shops">
+<div class="cover" style="--acc:#f2b880;--accbg:#f2b88040"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Business Kits</span><h4>Bay Ledger</h4><span class="cprice">$39 · Gumroad</span></div>
+<div class="body"><h3>Bay Ledger</h3><span class="meta">Business Kits</span>
+<div class="foot"><span class="price">$39</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/cpkmhl" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Creative &amp; Games" data-name="constraint dungeon forge — seeded dungeon generator with guarantees (go)">
+<div class="cover" style="--acc:#f472b6;--accbg:#f472b640"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Creative &amp; Games</span><h4>Constraint Dungeon Forge</h4><span class="cprice">$39 · Gumroad</span></div>
+<div class="body"><h3>Constraint Dungeon Forge</h3><span class="meta">Creative &amp; Games</span>
+<div class="foot"><span class="price">$39</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/bbiqm" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article><article class="work" data-cat="Business Kits" data-name="truckledger">
+<div class="cover" style="--acc:#f2b880;--accbg:#f2b88040"><div class="chead"><span class="cico"></span>ORCANOX</div>
+<span class="ccat">Business Kits</span><h4>TruckLedger</h4><span class="cprice">$39 · Gumroad</span></div>
+<div class="body"><h3>TruckLedger</h3><span class="meta">Business Kits</span>
+<div class="foot"><span class="price">$39</span>
+<a class="go" href="https://nabilkarem5.gumroad.com/l/eibriu" target="_blank" rel="noopener" data-en="View on Gumroad ↗" data-ar="شوفه على Gumroad ↗">View on Gumroad ↗</a></div></div></article></div>
+<a class="viewall" href="works.html" data-en="Browse all 86 works →" data-ar="تصفح كل الأعمال الـ86 ←">Browse all 86 works →</a>
+</section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-brand">
-          <svg viewBox="0 0 559 446" class="footer-logo-icon" aria-hidden="true">
-            <path fill="currentColor" d="M390 56v12c.1 2.3.5 4 1 6a73 73 0 0 0 12 24c2 2.3 5.7 4 7 7 4 3.4 9.6 6.8 14 9 1.7.6 5.7 1.1 7 2 1.9 1.3 2.9 2.3 0 4v1c-.6 1.8-1.9 3.5-3 5q-3 4-7 7c-4.3 3.2-9.5 6.8-15 7h-1q-2 1.6-5 2h-4c-5.2.7-12.9 2.2-18 0h-6c-1.6 0-3-.8-4-1h-3a17 17 0 0 1-6-2h-1c-2.5-.1-4-1.2-6-2l-4-1c-8.4-2-20.3-6.6-27-12h-1c-4.6-1-9.5-4.3-13.7-6.3s-10.5-3-13.3-6.7h-1c-4-1-8.9-3.5-12-6h-1c-6.8-1.6-13.6-6-20-9-6.5-2.8-14.6-5.7-20-10h-1c-7-1.2-15.4-4-22-6h-97c-5.3 4.3-13.7 4.3-18.7 10.3S90.8 101 88 108c-.4 1.5-.8 2.3-1 4-.2 1.6-.8 4-1 5v51c.2 1.2.8 3.2 1 5 .2 2 .5 3.2 1 5a79 79 0 0 0 6 12c.8.7 1.4 2.2 2 3 1.8 2 4.9 3.4 6 6 9.5 8.3 23.5 10.3 33 18h1c5.1 1.2 12 4.8 16 8h1c4 1 8.9 3.5 12 6h1q4.6 1.2 8 4h1c2 .1 2.6 1.3 4 2 1.6.8 2.7.7 4 2h1q2.5.3 4 2h1c3 .7 6.7 2 9 4h1c4.7.8 13.4 3.1 17 6h1c2.5.1 4 1.3 6 2 1.8.4 3 .8 5 1q3 .4 5 1c1.6-.2 2 0 3 1h1q2.5-.5 4 1h1q2.5-.5 4 1h1c2.2-.2 4.5-.3 6 1h1q4-.4 7 1h45c1.2-.2 3.1-1 5-1h6c1.5-.6 2.9-1.3 5-1h1q1.5-1.4 4-1h1q1.5-1.4 4-1h1c2.4-1.3 5-1.6 8-2l5-1c2-.7 3.6-1.6 6-2 4-.7 7.2-1.7 11-3 2.3-1 4.2-2.5 7-3h1q1.5-1.7 4-2h1c1.9-1.5 3.9-2 6-3q2.9-1.6 6-3a95 95 0 0 0 11-5c4.4-2.8 8.9-6 14-8 0 0 .6.2 1 0 1.8-2.8 7-4.8 10-6 0 0 .6.2 1 0 1.5-2.4 5.3-4 8-5 0 0 .6.2 1 0 1.5-2.4 5.3-4 8-5 0 0 .6.2 1 0 1.3-2 3.8-3.1 6-4 0 0 .6.2 1 0 2-3 7.7-5.6 11-7l5-2c6.3-3.8 11.8-9.6 18-14v-1c0-1.9-.4-4.2 0-6-1-4.5-3.9-5.5-7-8h-1c-1.2 0-2.8-.2-4 0-8.9 1.7-16.5 11.3-25.2 14.8-8.8 3.4-16.9 10.7-25.8 14.2h-1c-10.9 10.6-29.2 16-42.7 23.3S343.7 234.6 328 235h-1q-1.5 1.4-4 1h-1q-1.5 1.4-4 1h-1c-1.5 1.3-3.9 1.2-6 1h-1c-1.7 1.3-4.6 1.2-7 1-1 .2-2.4 1-4 1h-5c-6.6 0-13.4.4-20 0-1.9-.1-2.7.3-4-1h-8c-2.8-.2-5.7-1.3-8-2h-2q-5.7.4-10-2h-1q-4.5 0-8-2h-1a10 10 0 0 1-6-2h-1c-5.9-.2-12-3.8-17-6l-4-1c-1.7-.5-2.8-.7-4-2h-1q-2.5-.2-4-2h-1q-3.4-.9-6-3h-1c-3.5-.8-7.3-2.9-10-5h-1c-1.7 0-2.2-.7-3-2h-1c-11.6-2.7-23.2-11.5-34.2-15.8-11-4.2-25.9-9.2-29.8-21.2h4c16.2 0 32.8-1 49 0 1.7.1 3 .8 4 1 2.1.4 3.4-.5 5 1h1c3.6.1 8.4 1.8 11 4h1a45 45 0 0 1 18 8h1q4.6 1.2 8 4h1c4.2 1 8.3 3.4 12 5q3.4 1.2 7 2c5.7 1.3 13 2.3 18 5h1c3.7-.2 7 1.1 10 2h9c1.6 0 3 .8 4 1h32c2.2-1.6 6-1 9-1h1a63 63 0 0 1 22-4 22 22 0 0 1 8-2c1.7-1.4 3.7-1.6 6-2a81 81 0 0 0 12-3c2.3-1 4.2-2.5 7-3h1q1.5-1.7 4-2h1c1.9-1.5 3.6-2.2 6-3l3-1c4.1-2.3 8.4-5.2 13-7 0 0 .6.2 1 0 1.5-2.4 6.3-5 9-6 0 0 .6.2 1 0 5.3-8.1 17.6-12.5 24.8-20.2C439.9 144 445 133 452 126v-1a12 12 0 0 1 2-5c2.1-2.2 8.9-1 12-1q2 .2 4 0c1-.2 2.3-1.2 4-1h1q2.1-1.5 5-2h1q2.1-1.9 5-3s.6.2 1 0c9-9.3 18-15.4 23-28 1.1-2.8 3.5-6.4 4-9 .2-1 .2-3 0-4-1.5-6-12.3-2.4-15.7 2.3S484.7 80 479 80h-7c-7.8 4.3-19.3 5.7-23 16a37 37 0 0 0-22-24c-1.5-.5-2.5-.7-4-1-2.1-.5-3.6-.2-5-2h-1a22 22 0 0 1-12-8c-2-2.9-3.4-6.5-6-9h-1c-3.9-.6-6.1 1-8 4m-181 45h1c2.2-.2 4.5-.3 6 1h1q2.5-.5 4 1h1a33 33 0 0 1 17 7h1c4.4 1 8.2 4.1 12 6 2.1 1 4.1 1.5 6 3h1c4 1 8.9 3.5 12 6h11l12 6h1c4 1 8.9 3.5 12 6h1a61 61 0 0 1 21 10h1c3.5.8 7.3 2.9 10 5h1c6.1 1.4 12.3 5 18 7 1.8.4 3 .8 5 1 1.8.2 3.7.8 5 1q2.5-.5 4 1h6c2.5 0 4 .3 6 1h3q-.7 2.1-3 2a46 46 0 0 1-16 7l-10 3c-2 .8-3.4 1.9-6 2h-1c-2.6 2.1-7.5 3-11 3h-1c-3.1 2.5-10.7 3.5-15 3h-1c-1.5 1.3-3.9 1.2-6 1-1 .2-2.4 1-4 1h-11c-3.8.4-8.3.4-12 0h-9c-2.3 0-4.3-.7-6-1h-3c-1.8 0-2.9-.7-4-1-3.5-.8-7-.7-10-2h-1c-4.1-.7-9.8-1.4-13-4h-1q-4-.6-7-3h-1q-2.5-.2-4-2h-1q-3.4-.9-6-3h-1c-7.2-1.7-13.3-5.9-20.2-8.8-7-2.8-16.2-4.3-22.8-7.2h-11c-14 0-28.9.3-42-1-2.3 0-4.8.3-7 0a6 6 0 0 1-5-5c-1.8-4.8-.4-10.4 0-15 0-4.3-.4-8.7 0-13 .2-3.2 2.2-7.3 4-10q2-3 5-5c2.1-2 5.4-2.3 8-3 15.6-3.9 36.3-1 53-1 5.2 0 12-.5 17 0s12.2-1.8 16 1Z"></path>
-          </svg>
-          <span class="footer-logo-text">ORCANOX</span>
-        </div>
-        <p class="footer-tagline">Next-generation AI infrastructure for the modern builder.</p>
-        <div class="footer-bottom">
-          <span>&copy; <span id="year"></span> Orcanox. All rights reserved.</span>
-          <span class="footer-sep">·</span>
-          <span>Built with <span class="heart">&lt;/&gt;</span> by Nabil Karem</span>
-        </div>
-      </div>
-    </div>
-  </footer>
+<section>
+<h2 data-en="One Builder, Real Products" data-ar="بانٍ واحد، منتجات حقيقية">One Builder, Real Products</h2>
+<p class="sub" data-en="Orcanox is a solo studio. Everything here is designed, built, and hosted in-house — no agencies, no resellers, no rented infrastructure. If it is not live or published, it is not listed." data-ar="Orcanox استوديو فردي. كل ما هنا مصمم ومبني ومستضاف داخليًا — بلا وكالات ولا وسطاء ولا بنية مستأجرة. ما ليس حيًا أو منشورًا لا يُعرض.">Orcanox is a solo studio. Everything here is designed, built, and hosted in-house — no agencies, no resellers, no rented infrastructure. If it is not live or published, it is not listed.</p>
+<div class="stats" style="margin-top:0;border-top:none;padding-top:0">
+<div class="stat"><b>10</b><span data-en="Live deployments" data-ar="منتجات حية">Live deployments</span></div>
+<div class="stat"><b>76</b><span data-en="Digital kits published" data-ar="منتجًا رقميًا منشورًا">Digital kits published</span></div>
+<div class="stat"><b>100<em>%</em></b><span data-en="Self-hosted" data-ar="استضافة ذاتية">Self-hosted</span></div>
+<div class="stat"><b>0</b><span data-en="Third-party trackers" data-ar="أدوات تتبع خارجية">Third-party trackers</span></div>
+</div></section>
+</main>
 
-  <script src="js/main.js"></script>
-</body>
-</html>
+<footer><div class="wrap footgrid">
+<div><b style="color:var(--text)">Orcanox · <span data-en="One Builder, Real Products" data-ar="بانٍ واحد، منتجات حقيقية">One Builder, Real Products</span></b>
+<p style="margin:6px 0 0" data-en="Designed, built, and self-hosted in-house by Nabil Karem. No third-party trackers on this site." data-ar="تصميم وبناء واستضافة ذاتية بالكامل بواسطة نبيل كريم. لا أدوات تتبع خارجية في هذا الموقع.">Designed, built, and self-hosted in-house by Nabil Karem. No third-party trackers on this site.</p></div>
+<div class="footlinks">
+<a href="https://github.com/Nabilkarem911">GitHub</a>
+<a href="https://nabilkarem5.gumroad.com">Gumroad</a>
+<a href="https://bio.site/orcanox">bio.site/orcanox</a>
+<a href="https://www.instagram.com/orcanox.xyz">Instagram</a>
+<a href="mailto:nabil@orcanox.xyz">Email</a>
+</div></div></footer>
+<script>
+const I18N={ar:{dir:'rtl'},en:{dir:'ltr'}};
+function setLang(l){document.documentElement.lang=l;document.documentElement.dir=I18N[l].dir;
+document.querySelectorAll('[data-en]').forEach(e=>{e.textContent=e.dataset[l]||e.dataset.en});
+document.querySelectorAll('[data-ph-en]').forEach(e=>{e.placeholder=e.dataset['ph'+(l==='ar'?'Ar':'En')]});
+localStorage.setItem('orcanox-lang',l);const b=document.getElementById('langBtn');if(b)b.textContent=l==='ar'?'EN':'عربي';}
+document.addEventListener('DOMContentLoaded',()=>{setLang(localStorage.getItem('orcanox-lang')||'en');
+const b=document.getElementById('langBtn');if(b)b.onclick=()=>setLang(document.documentElement.lang==='ar'?'en':'ar');
+document.querySelectorAll('[data-slide]').forEach(btn=>btn.onclick=()=>{const s=document.getElementById(btn.dataset.slide);
+s.scrollBy({left:(document.documentElement.dir==='rtl'?-1:1)*parseInt(btn.dataset.dir)*700,behavior:'smooth'})});
+document.querySelectorAll('.tab[data-log]').forEach(t=>t.onclick=()=>{
+document.querySelectorAll('.tab[data-log]').forEach(x=>x.classList.remove('on'));t.classList.add('on');
+document.querySelectorAll('.logpane').forEach(p=>p.hidden=p.id!=='log-'+t.dataset.log);});
+const q=document.getElementById('q');let cat='All';
+function apply(){let n=0;document.querySelectorAll('.catalog .work[data-name]').forEach(c=>{
+const ok=(cat==='All'||c.dataset.cat===cat)&&(!q||c.dataset.name.includes(q.value.toLowerCase()));
+c.style.display=ok?'':'none';if(ok)n++});
+const el=document.getElementById('count');if(el)el.textContent=n;}
+document.querySelectorAll('.tab[data-cat]').forEach(t=>t.onclick=()=>{
+document.querySelectorAll('.tab[data-cat]').forEach(x=>x.classList.remove('on'));t.classList.add('on');cat=t.dataset.cat;apply()});
+if(q)q.oninput=apply;apply();});
+</script></body></html>
